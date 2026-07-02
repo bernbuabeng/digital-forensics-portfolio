@@ -38,3 +38,17 @@ A removable USB storage device was submitted for forensic examination as part of
 - Evidence Preservation
 - Chain of Custody Awareness
 - Technical Documentation
+
+
+---
+
+## Investigation Workflow
+
+The forensic acquisition process followed accepted digital forensic procedures to preserve the integrity of the original evidence.
+
+1. Identified the evidence source and verified that the media was ready for acquisition.
+2. Used FTK Imager to create a forensic image of the storage device.
+3. Selected the appropriate image format and configured the destination for the evidence image.
+4. Generated cryptographic hash values during the imaging process to verify evidence integrity.
+5. Verified that the acquired forensic image matched the original media using the generated hash values.
+6. Documented the acquisition process to maintain a clear record of the investigation.
